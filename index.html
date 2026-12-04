@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Calculadora de Economia Tributária</title>
-<meta name="description" content="Descubra as possibilidades de economia tributária da sua clínica através da Equiparação Hospitalar. Solicite uma análise personalizada.">
+<title>Calculadora de Transação Tributária</title>
+<meta name="description" content="Descubra quais possibilidades legais de negociação podem estar disponíveis para sua empresa. Solicite uma pré-análise gratuita do seu passivo tributário.">
 <meta name="theme-color" content="#1B4D4E">
-<meta property="og:title" content="Calculadora de Economia Tributária">
-<meta property="og:description" content="Descubra as possibilidades de economia tributária da sua clínica através da Equiparação Hospitalar.">
+<meta property="og:title" content="Calculadora de Transação Tributária">
+<meta property="og:description" content="Descubra quais possibilidades legais de negociação podem estar disponíveis para sua empresa.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,16 +32,16 @@ window.CONFIG = {
 
   // WhatsApp que recebe os leads: DDI + DDD + número, só números
   whatsappNumber: "5511921473517",
-  whatsappIntro: "Olá! Acabei de fazer a simulação de economia tributária e gostaria de falar com um especialista.",
+  whatsappIntro: "Olá! Acabei de solicitar a pré-análise do meu passivo tributário e gostaria de falar com um especialista.",
 
   // Pixel da Meta: cole só o número do ID. Vazio = pixel desligado
-  pixelId: "1331505969087035",
+  pixelId: "1459813422905958",
 
   // Link da política de privacidade
   privacyPolicyUrl: "#",
 
   // Opcional: URL de webhook (n8n, Make, Zapier, CRM) para salvar o lead no envio do formulário
-  webhookUrl: "https://script.google.com/macros/s/AKfycbwGGvCKt7SGVUI8kfHkUP2dYpriOBaHvhsfWtPPnh0SfLd0CgMhEev6RvpUadBGQD140g/exec",
+  webhookUrl: "https://script.google.com/macros/s/AKfycbwZM_LiE__S9ZnC4yCPsQ0u8jwD-V4AcJVXQl1tN8GhxC7itCnZENxuCRulXkplF00L/exec",
 
   // true = mostra as UTMs no fim da mensagem do WhatsApp
   includeUtmsInMessage: false,
@@ -217,6 +217,9 @@ h1{margin:0;font-family:var(--serif);font-weight:500;color:var(--offwhite)}
 .consent input:checked{background:var(--copper);border-color:var(--copper)}
 .consent input:checked::after{content:"";width:9px;height:5px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:translateY(-1px) rotate(-45deg)}
 .consent input:focus-visible{outline:2px solid var(--copper-soft);outline-offset:2px}
+.consent.sem-fat{margin-top:20px;font-size:.8125rem;color:var(--offwhite)}
+.consent.sem-fat input:disabled{opacity:.5}
+.money:disabled{opacity:.45;cursor:not-allowed}
 .consent a,.privacy-note a{color:var(--copper-soft);text-decoration:underline;text-underline-offset:2px}
 .privacy-note{margin-top:16px;display:flex;align-items:flex-start;gap:8px;font-size:.7rem;line-height:1.625;color:var(--sage)}
 .privacy-note svg{margin-top:3px;color:var(--copper)}
@@ -233,6 +236,10 @@ h1{margin:0;font-family:var(--serif);font-weight:500;color:var(--offwhite)}
 </style>
 </head>
 <body>
+
+<noscript><img height="1" width="1" style="display:none" alt=""
+src="https://www.facebook.com/tr?id=1459813422905958&ev=PageView&noscript=1"
+/></noscript>
 
 <div class="progress" id="progress"><span id="progressBar"></span></div>
 
@@ -253,22 +260,24 @@ h1{margin:0;font-family:var(--serif);font-weight:500;color:var(--offwhite)}
   <!-- 01 · Capa -->
   <section class="screen active" id="s1" data-step="1">
     <div class="logo logo-lg" data-brand-logo></div>
-    <div class="eyebrow">Calculadora de Economia Tributária</div>
-    <h1 class="hero-title">Quanto sua clínica poderia <span class="highlight">economizar</span> em impostos?</h1>
-    <p class="lead">Descubra seu potencial de economia tributária por meio da Equiparação Hospitalar, um benefício previsto em lei que pode reduzir a tributação de IRPJ e CSLL de empresas da área da saúde que atendam aos requisitos legais.</p>
+    <div class="eyebrow">Calculadora de Transação Tributária</div>
+    <h1 class="hero-title">Sua empresa tem <span class="highlight">dívidas tributárias?</span></h1>
+    <p class="lead">Descubra quais possibilidades legais de negociação podem estar disponíveis para sua empresa.</p>
+    <p class="lead">A Transação Tributária permite avaliar condições diferenciadas de pagamento, incluindo possíveis descontos em juros, multas e encargos, conforme os requisitos aplicáveis.</p>
+    <p class="lead">Preencha algumas informações e solicite uma pré-análise gratuita do seu passivo tributário.</p>
 
     <ul class="benefits">
       <li>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></svg>
-        Simulação gratuita e personalizada.
+        Pré-análise gratuita e personalizada.
       </li>
       <li>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>
-        Possibilidade de redução legal de impostos.
+        Possíveis descontos em juros, multas e encargos.
       </li>
       <li>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
-        Análise especializada.
+        Análise especializada do seu passivo tributário.
       </li>
     </ul>
 
@@ -283,33 +292,34 @@ h1{margin:0;font-family:var(--serif);font-weight:500;color:var(--offwhite)}
     </div>
 
     <button class="btn-cta" type="button" id="startBtn">
-      Calcular minha economia
+      Simular minha negociação
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
     </button>
     <p class="note">Gratuito, rápido e sem compromisso.</p>
   </section>
 
-  <!-- 02 · Faturamento -->
+  <!-- 02 · Valor da dívida -->
   <section class="screen" id="s2" data-step="2">
-    <h1 class="q-title">Qual é o <span class="highlight">faturamento mensal</span> médio da sua empresa?</h1>
-    <p class="sub">Considere a média de faturamento dos últimos 12 meses.</p>
-    <input class="money" id="money" type="text" inputmode="numeric" autocomplete="off" placeholder="R$ 0,00" aria-label="Faturamento mensal médio">
-    <p class="helper">Essa informação será utilizada para estimar seu potencial de economia tributária.</p>
+    <h1 class="q-title">Qual é o valor aproximado da <span class="highlight">dívida tributária</span> da sua empresa?</h1>
+    <p class="sub">Considere o valor total dos débitos tributários que deseja negociar.</p>
+    <input class="money" id="divida" type="text" inputmode="numeric" autocomplete="off" placeholder="R$ 0,00" aria-label="Valor aproximado da dívida tributária">
+    <p class="helper">Um valor aproximado já é suficiente para a pré-análise.</p>
     <button class="btn-cta mt" type="button" id="next2" disabled>
       Continuar
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
     </button>
   </section>
 
-  <!-- 03 · Regime tributário -->
+  <!-- 03 · Situação dos débitos -->
   <section class="screen" id="s3" data-step="3">
-    <h1 class="q-title">Qual é o <span class="highlight">regime tributário</span> da sua empresa?</h1>
-    <p class="sub">Selecione o regime tributário utilizado atualmente.</p>
-    <div class="options" id="regimeOptions" role="radiogroup" aria-label="Regime tributário">
-      <button class="opt" type="button" role="radio" aria-checked="false" data-value="Simples Nacional">Simples Nacional<span class="radio"></span></button>
-      <button class="opt" type="button" role="radio" aria-checked="false" data-value="Lucro Presumido">Lucro Presumido<span class="radio"></span></button>
-      <button class="opt" type="button" role="radio" aria-checked="false" data-value="Lucro Real">Lucro Real<span class="radio"></span></button>
-      <button class="opt" type="button" role="radio" aria-checked="false" data-value="Não sei informar">Não sei informar<span class="radio"></span></button>
+    <h1 class="q-title">Onde estão os <span class="highlight">débitos tributários</span> da sua empresa?</h1>
+    <p class="sub">Selecione a opção que melhor representa sua situação atual.</p>
+    <div class="options" id="situacaoOptions" role="radiogroup" aria-label="Situação dos débitos">
+      <button class="opt" type="button" role="radio" aria-checked="false" data-value="Na Receita Federal">Na Receita Federal.<span class="radio"></span></button>
+      <button class="opt" type="button" role="radio" aria-checked="false" data-value="Na dívida ativa da União (PGFN)">Na dívida ativa da União (PGFN).<span class="radio"></span></button>
+      <button class="opt" type="button" role="radio" aria-checked="false" data-value="Possuo débitos nos dois órgãos">Possuo débitos nos dois órgãos.<span class="radio"></span></button>
+      <button class="opt" type="button" role="radio" aria-checked="false" data-value="São dívidas estaduais ou municipais">São dívidas estaduais ou municipais.<span class="radio"></span></button>
+      <button class="opt" type="button" role="radio" aria-checked="false" data-value="Não sei informar">Não sei informar.<span class="radio"></span></button>
     </div>
     <button class="btn-cta mt" type="button" id="next3" disabled>
       Continuar
@@ -317,15 +327,15 @@ h1{margin:0;font-family:var(--serif);font-weight:500;color:var(--offwhite)}
     </button>
   </section>
 
-  <!-- 04 · Exames ou procedimentos -->
+  <!-- 04 · Faturamento -->
   <section class="screen" id="s4" data-step="4">
-    <h1 class="q-title">Sua empresa realiza <span class="highlight">exames ou procedimentos</span> além de consultas?</h1>
-    <p class="sub">A Equiparação Hospitalar pode beneficiar empresas que realizam determinados exames, cirurgias e procedimentos, desde que atendam aos requisitos legais.</p>
-    <div class="options" id="procOptions" role="radiogroup" aria-label="Exames ou procedimentos">
-      <button class="opt" type="button" role="radio" aria-checked="false" data-value="true">Sim, realizamos exames ou procedimentos.<span class="radio"></span></button>
-      <button class="opt" type="button" role="radio" aria-checked="false" data-value="false">Não, realizamos apenas consultas.<span class="radio"></span></button>
-    </div>
-    <p class="italic-note">Consultas médicas simples não se enquadram nesse benefício.</p>
+    <h1 class="q-title">Qual é o <span class="highlight">faturamento mensal</span> médio da sua empresa?</h1>
+    <p class="sub">Considere a média de faturamento dos últimos 12 meses.</p>
+    <input class="money" id="faturamento" type="text" inputmode="numeric" autocomplete="off" placeholder="R$ 0,00" aria-label="Faturamento mensal médio">
+    <label class="consent sem-fat">
+      <input type="checkbox" id="semFaturamento">
+      <span>Minha empresa está sem faturamento atualmente.</span>
+    </label>
     <button class="btn-cta mt" type="button" id="next4" disabled>
       Continuar
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
@@ -334,8 +344,9 @@ h1{margin:0;font-family:var(--serif);font-weight:500;color:var(--offwhite)}
 
   <!-- 05 · Dados -->
   <section class="screen" id="s5" data-step="5">
-    <h1 class="q-title">Receba seu resultado pelo <span class="highlight">WhatsApp.</span></h1>
-    <p class="sub">Estamos a um passo de finalizar sua pré-análise. Preencha seus dados para que nossa equipe possa avaliar as possibilidades de economia tributária da sua empresa.</p>
+    <h1 class="q-title">Descubra as possibilidades de negociação da sua <span class="highlight">dívida tributária.</span></h1>
+    <p class="sub">Sua pré-análise está quase pronta!</p>
+    <p class="sub">Preencha seus dados para que nossa equipe avalie as informações da sua empresa e entre em contato pelo WhatsApp.</p>
 
     <form class="form" id="leadForm" novalidate>
       <div class="field">
@@ -344,29 +355,34 @@ h1{margin:0;font-family:var(--serif);font-weight:500;color:var(--offwhite)}
         <div class="error" id="nomeErr">Informe seu nome.</div>
       </div>
       <div class="field">
-        <label for="email">E-mail <span>(opcional)</span></label>
-        <input class="input" id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Digite seu melhor e-mail.">
-        <div class="error" id="emailErr">E-mail inválido.</div>
+        <label for="cnpj">CNPJ da empresa</label>
+        <input class="input" id="cnpj" name="cnpj" type="text" inputmode="numeric" autocomplete="off" placeholder="00.000.000/0000-00">
+        <div class="error" id="cnpjErr">Informe um CNPJ válido.</div>
       </div>
       <div class="field">
         <label for="whatsapp">WhatsApp</label>
-        <input class="input" id="whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(00) 00000-0000">
+        <input class="input" id="whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="Digite seu número com DDD.">
         <div class="error" id="whatsErr">Informe um WhatsApp válido com DDD.</div>
+      </div>
+      <div class="field">
+        <label for="email">E-mail</label>
+        <input class="input" id="email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Digite seu melhor e-mail.">
+        <div class="error" id="emailErr">E-mail inválido.</div>
       </div>
 
       <label class="consent">
         <input type="checkbox" id="consent">
-        <span>Concordo com o uso dos meus dados para receber a análise, conforme a <a href="#" target="_blank" rel="noopener" data-privacy>Política de Privacidade</a>.</span>
+        <span>Concordo com o uso dos meus dados para receber a pré-análise, conforme a <a href="#" target="_blank" rel="noopener" data-privacy>Política de Privacidade</a>.</span>
       </label>
 
       <button class="btn-cta mt" type="submit" id="submitBtn" disabled>
-        Receber minha simulação
+        Receber minha pré-análise
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
       </button>
 
       <p class="privacy-note">
         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-        <span>Seus dados serão utilizados para o envio da análise e atendimento relacionado, conforme nossa <a href="#" target="_blank" rel="noopener" data-privacy>Política de Privacidade</a>.</span>
+        <span>Seus dados serão utilizados para o atendimento relacionado à sua solicitação, conforme nossa <a href="#" target="_blank" rel="noopener" data-privacy>Política de Privacidade</a>.</span>
       </p>
     </form>
   </section>
@@ -377,14 +393,14 @@ h1{margin:0;font-family:var(--serif);font-weight:500;color:var(--offwhite)}
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21.801 10A10 10 0 1 1 17 3.335"/><path d="m9 11 3 3L22 4"/></svg>
     </div>
     <h1 class="success-title">Sua solicitação foi <span class="highlight">recebida!</span></h1>
-    <p class="success-text">Nossa equipe irá analisar as informações da sua empresa para identificar as possibilidades de economia tributária.</p>
-    <p class="success-text">Em breve, entraremos em contato pelo WhatsApp.</p>
+    <p class="success-text">Recebemos as informações da sua empresa.</p>
+    <p class="success-text" id="successFirmText"></p>
 
     <div class="antecipar">
-      <h2>Deseja <span class="highlight">antecipar</span> o atendimento?</h2>
+      <h2>Deseja <span class="highlight">antecipar</span> seu atendimento?</h2>
       <a class="btn-cta" id="waBtn" href="#" target="_blank" rel="noopener">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
-        Falar com um especialista
+        Falar com um especialista pelo WhatsApp
       </a>
     </div>
   </section>
@@ -398,10 +414,12 @@ h1{margin:0;font-family:var(--serif);font-weight:500;color:var(--offwhite)}
 
   var state = {
     step: 1,
+    divida: 0,
+    situacao: null,
     faturamento: 0,
-    regime: null,
-    procedimentos: null,
+    semFaturamento: false,
     nome: "",
+    cnpj: "",
     email: "",
     whatsapp: "",
     eventId: null,
@@ -422,7 +440,7 @@ h1{margin:0;font-family:var(--serif);font-weight:500;color:var(--offwhite)}
 
   /* ---------- Marca ---------- */
   function escapeAttr(s) { return String(s).replace(/"/g, "&quot;"); }
-  document.title = "Calculadora de Economia Tributária | " + C.brandName;
+  document.title = "Calculadora de Transação Tributária | " + C.brandName;
   document.querySelectorAll("[data-brand-logo]").forEach(function (el) {
     if (C.logoUrl) {
       el.innerHTML = '<img src="' + escapeAttr(C.logoUrl) + '" alt="' + escapeAttr(C.brandName) + '">';
@@ -436,6 +454,7 @@ h1{margin:0;font-family:var(--serif);font-weight:500;color:var(--offwhite)}
     $("avatar").innerHTML = '<img src="' + escapeAttr(C.specialist.photoUrl) + '" alt="' + escapeAttr(C.specialist.name) + '">';
   }
   document.querySelectorAll("[data-privacy]").forEach(function (a) { a.href = C.privacyPolicyUrl || "#"; });
+  $("successFirmText").textContent = "A equipe da " + C.brandName + " irá avaliar seu perfil para identificar possíveis alternativas legais de negociação do seu passivo tributário.";
 
   /* ---------- Pixel da Meta ---------- */
   if (C.pixelId) {
@@ -453,11 +472,12 @@ h1{margin:0;font-family:var(--serif);font-weight:500;color:var(--offwhite)}
     state.leadFired = true;
     if (typeof window.fbq === "function") {
       fbq("track", "Lead", {
-        content_name: "Calculadora de Economia Tributária",
-        content_category: "Equiparação Hospitalar",
-        regime_tributario: state.regime,
-        faz_procedimentos: state.procedimentos ? "sim" : "nao",
-        faturamento_mensal: state.faturamento
+        content_name: "Calculadora de Transação Tributária",
+        content_category: "Transação Tributária",
+        valor_divida: state.divida,
+        situacao_debitos: state.situacao,
+        faturamento_mensal: state.semFaturamento ? 0 : state.faturamento,
+        sem_faturamento: state.semFaturamento ? "sim" : "nao"
       }, { eventID: state.eventId });
     }
   }
@@ -476,29 +496,39 @@ h1{margin:0;font-family:var(--serif);font-weight:500;color:var(--offwhite)}
     $("backBtn").classList.toggle("is-hidden", step === 6);
     $("counter").classList.toggle("is-hidden", step === 6);
     window.scrollTo(0, 0);
-    if (step === 2) setTimeout(function () { $("money").focus(); }, 60);
+    if (step === 2) setTimeout(function () { $("divida").focus(); }, 60);
+    if (step === 4 && !state.semFaturamento) setTimeout(function () { $("faturamento").focus(); }, 60);
   }
 
   $("startBtn").addEventListener("click", function () { go(2); });
   $("backBtn").addEventListener("click", function () { if (state.step > 1 && state.step < 6) go(state.step - 1); });
 
-  /* ---------- Etapa 2: faturamento ---------- */
+  /* ---------- Máscara de moeda ---------- */
   function brl(v) {
-    return v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" }).replace(/ /g, " ");
+    return v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" }).replace(/\u00a0/g, " ");
   }
-  var money = $("money");
-  money.addEventListener("input", function () {
-    var digits = money.value.replace(/\D/g, "").replace(/^0+/, "").slice(0, 13);
-    state.faturamento = digits ? parseInt(digits, 10) / 100 : 0;
-    money.value = digits ? brl(state.faturamento) : "";
-    $("next2").disabled = state.faturamento <= 0;
+  function bindMoney(inputId, onChange) {
+    var el = $(inputId);
+    el.addEventListener("input", function () {
+      var digits = el.value.replace(/\D/g, "").replace(/^0+/, "").slice(0, 13);
+      var value = digits ? parseInt(digits, 10) / 100 : 0;
+      el.value = digits ? brl(value) : "";
+      onChange(value);
+    });
+    return el;
+  }
+
+  /* ---------- Etapa 2: valor da dívida ---------- */
+  var divida = bindMoney("divida", function (v) {
+    state.divida = v;
+    $("next2").disabled = v <= 0;
   });
-  money.addEventListener("keydown", function (e) {
-    if (e.key === "Enter" && state.faturamento > 0) go(3);
+  divida.addEventListener("keydown", function (e) {
+    if (e.key === "Enter" && state.divida > 0) go(3);
   });
   $("next2").addEventListener("click", function () { go(3); });
 
-  /* ---------- Etapas 3 e 4: opções ---------- */
+  /* ---------- Etapa 3: situação dos débitos ---------- */
   function bindOptions(containerId, onPick) {
     var opts = document.querySelectorAll("#" + containerId + " .opt");
     opts.forEach(function (btn) {
@@ -510,13 +540,37 @@ h1{margin:0;font-family:var(--serif);font-weight:500;color:var(--offwhite)}
       });
     });
   }
-  bindOptions("regimeOptions", function (v) { state.regime = v; $("next3").disabled = false; });
-  bindOptions("procOptions", function (v) { state.procedimentos = v === "true"; $("next4").disabled = false; });
+  bindOptions("situacaoOptions", function (v) { state.situacao = v; $("next3").disabled = false; });
   $("next3").addEventListener("click", function () { go(4); });
+
+  /* ---------- Etapa 4: faturamento ---------- */
+  var semFat = $("semFaturamento");
+  function refreshFaturamento() {
+    $("next4").disabled = !(state.semFaturamento || state.faturamento > 0);
+  }
+  var faturamento = bindMoney("faturamento", function (v) {
+    state.faturamento = v;
+    refreshFaturamento();
+  });
+  faturamento.addEventListener("keydown", function (e) {
+    if (e.key === "Enter" && !$("next4").disabled) go(5);
+  });
+  semFat.addEventListener("change", function () {
+    state.semFaturamento = semFat.checked;
+    if (semFat.checked) {
+      state.faturamento = 0;
+      faturamento.value = "";
+      faturamento.disabled = true;
+    } else {
+      faturamento.disabled = false;
+      setTimeout(function () { faturamento.focus(); }, 40);
+    }
+    refreshFaturamento();
+  });
   $("next4").addEventListener("click", function () { go(5); });
 
   /* ---------- Etapa 5: dados ---------- */
-  var nome = $("nome"), email = $("email"), whats = $("whatsapp"), consent = $("consent");
+  var nome = $("nome"), cnpj = $("cnpj"), email = $("email"), whats = $("whatsapp"), consent = $("consent");
 
   function maskPhone(v) {
     var d = v.replace(/\D/g, "").slice(0, 11);
@@ -526,12 +580,36 @@ h1{margin:0;font-family:var(--serif);font-weight:500;color:var(--offwhite)}
     if (d.length <= 10) return "(" + d.slice(0, 2) + ") " + d.slice(2, 6) + "-" + d.slice(6);
     return "(" + d.slice(0, 2) + ") " + d.slice(2, 7) + "-" + d.slice(7);
   }
+  function maskCnpj(v) {
+    var d = v.replace(/\D/g, "").slice(0, 14);
+    if (d.length <= 2) return d;
+    if (d.length <= 5) return d.slice(0, 2) + "." + d.slice(2);
+    if (d.length <= 8) return d.slice(0, 2) + "." + d.slice(2, 5) + "." + d.slice(5);
+    if (d.length <= 12) return d.slice(0, 2) + "." + d.slice(2, 5) + "." + d.slice(5, 8) + "/" + d.slice(8);
+    return d.slice(0, 2) + "." + d.slice(2, 5) + "." + d.slice(5, 8) + "/" + d.slice(8, 12) + "-" + d.slice(12);
+  }
+  function cnpjOk(v) {
+    var d = v.replace(/\D/g, "");
+    if (d.length !== 14 || /^(\d)\1{13}$/.test(d)) return false;
+    function dv(len) {
+      var peso = len === 12 ? 5 : 6, soma = 0;
+      for (var i = 0; i < len; i++) {
+        soma += parseInt(d.charAt(i), 10) * peso;
+        peso = peso === 2 ? 9 : peso - 1;
+      }
+      var r = soma % 11;
+      return r < 2 ? 0 : 11 - r;
+    }
+    return dv(12) === parseInt(d.charAt(12), 10) && dv(13) === parseInt(d.charAt(13), 10);
+  }
+
   var validNome = function () { return nome.value.trim().length >= 3; };
-  var validEmail = function () { var v = email.value.trim(); return !v || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v); };
+  var validCnpj = function () { return cnpjOk(cnpj.value); };
+  var validEmail = function () { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim()); };
   var validWhats = function () { var n = whats.value.replace(/\D/g, "").length; return n === 10 || n === 11; };
 
   function refresh() {
-    $("submitBtn").disabled = !(validNome() && validEmail() && validWhats() && consent.checked);
+    $("submitBtn").disabled = !(validNome() && validCnpj() && validEmail() && validWhats() && consent.checked);
   }
   function showErr(input, errId, ok) {
     input.classList.toggle("invalid", !ok);
@@ -539,11 +617,13 @@ h1{margin:0;font-family:var(--serif);font-weight:500;color:var(--offwhite)}
   }
 
   whats.addEventListener("input", function () { whats.value = maskPhone(whats.value); if (validWhats()) showErr(whats, "whatsErr", true); refresh(); });
+  cnpj.addEventListener("input", function () { cnpj.value = maskCnpj(cnpj.value); if (validCnpj()) showErr(cnpj, "cnpjErr", true); refresh(); });
   nome.addEventListener("input", function () { if (validNome()) showErr(nome, "nomeErr", true); refresh(); });
   email.addEventListener("input", function () { if (validEmail()) showErr(email, "emailErr", true); refresh(); });
   consent.addEventListener("change", refresh);
   nome.addEventListener("blur", function () { if (nome.value) showErr(nome, "nomeErr", validNome()); });
-  email.addEventListener("blur", function () { showErr(email, "emailErr", validEmail()); });
+  cnpj.addEventListener("blur", function () { if (cnpj.value) showErr(cnpj, "cnpjErr", validCnpj()); });
+  email.addEventListener("blur", function () { if (email.value) showErr(email, "emailErr", validEmail()); });
   whats.addEventListener("blur", function () { if (whats.value) showErr(whats, "whatsErr", validWhats()); });
 
   /* ---------- Mensagem do WhatsApp ---------- */
@@ -552,11 +632,12 @@ h1{margin:0;font-family:var(--serif);font-weight:500;color:var(--offwhite)}
       C.whatsappIntro,
       "",
       "*Nome:* " + state.nome,
-      "*E-mail:* " + (state.email || "Não informado"),
+      "*CNPJ:* " + state.cnpj,
       "*WhatsApp:* " + state.whatsapp,
-      "*Faturamento mensal médio:* " + brl(state.faturamento),
-      "*Regime tributário:* " + state.regime,
-      "*Realiza exames ou procedimentos:* " + (state.procedimentos ? "Sim" : "Não, apenas consultas")
+      "*E-mail:* " + state.email,
+      "*Valor da dívida tributária:* " + brl(state.divida),
+      "*Situação dos débitos:* " + state.situacao,
+      "*Faturamento mensal médio:* " + (state.semFaturamento ? "Sem faturamento atualmente" : brl(state.faturamento))
     ];
     var u = state.utms;
     if (C.includeUtmsInMessage && Object.keys(u).length) {
@@ -574,12 +655,15 @@ h1{margin:0;font-family:var(--serif);font-weight:500;color:var(--offwhite)}
     if (!C.webhookUrl) return;
     var data = {
       nome: state.nome,
+      cnpj: state.cnpj,
+      cnpj_digitos: state.cnpj.replace(/\D/g, ""),
       email: state.email,
       whatsapp: state.whatsapp,
       whatsapp_digitos: "55" + state.whatsapp.replace(/\D/g, ""),
-      faturamento_mensal: state.faturamento.toFixed(2),
-      regime_tributario: state.regime,
-      faz_procedimentos: state.procedimentos ? "sim" : "nao",
+      valor_divida: state.divida.toFixed(2),
+      situacao_debitos: state.situacao,
+      faturamento_mensal: state.semFaturamento ? "0.00" : state.faturamento.toFixed(2),
+      sem_faturamento: state.semFaturamento ? "sim" : "nao",
       event_id: state.eventId,
       pagina: window.location.href.split("?")[0],
       criado_em: new Date().toISOString()
@@ -605,6 +689,7 @@ h1{margin:0;font-family:var(--serif);font-weight:500;color:var(--offwhite)}
     e.preventDefault();
     if ($("submitBtn").disabled) return;
     state.nome = nome.value.trim();
+    state.cnpj = cnpj.value.trim();
     state.email = email.value.trim();
     state.whatsapp = whats.value.trim();
     state.eventId = "lead_" + Date.now() + "_" + Math.random().toString(36).slice(2, 8);
@@ -622,7 +707,7 @@ h1{margin:0;font-family:var(--serif);font-weight:500;color:var(--offwhite)}
       if (C.redirectOnSubmit) {
         goToWhatsApp(url);
       } else {
-        btn.innerHTML = "Receber minha simulação" + ARROW;
+        btn.innerHTML = "Receber minha pré-análise" + ARROW;
         go(6);
       }
     }, 700);
