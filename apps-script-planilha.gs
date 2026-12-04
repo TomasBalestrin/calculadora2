@@ -76,9 +76,48 @@ function doPost(e) {
   }
 }
 
-// Permite abrir a URL /exec no navegador só para conferir se está no ar.
+/**
+ * Abrir a URL /exec no navegador mostra um diagnóstico: a qual planilha
+ * este script está gravando, quantos leads já entraram e qual a última
+ * linha. Serve para descobrir se o script está vinculado à planilha certa.
+ */
 function doGet() {
-  return resposta_({ ok: true, status: 'Webhook ativo' });
+  var info = { ok: true, status: 'Webhook ativo' };
+  try {
+    var planilha = SpreadsheetApp.getActiveSpreadsheet();
+    if (!planilha) {
+      info.ok = false;
+      info.erro = 'SpreadsheetApp.getActiveSpreadsheet() devolveu null: este ' +
+                  'projeto do Apps Script NÃO está vinculado a uma planilha. ' +
+                  'Crie o script por Extensões > Apps Script de dentro da ' +
+                  'planilha, ou use SpreadsheetApp.openById("ID_DA_PLANILHA").';
+      return resposta_(info);
+    }
+    info.planilha_nome = planilha.getName();
+    info.planilha_id = planilha.getId();
+    info.planilha_url = planilha.getUrl();
+    info.abas = planilha.getSheets().map(function (a) { return a.getName(); });
+
+    var aba = planilha.getSheetByName(ABA);
+    info.aba_leads_existe = !!aba;
+    if (aba) {
+      info.total_linhas = aba.getLastRow();
+      info.leads_gravados = Math.max(0, aba.getLastRow() - 1);
+      if (aba.getLastRow() > 1) {
+        var ult = aba.getRange(aba.getLastRow(), 1, 1, Math.min(6, aba.getLastColumn())).getDisplayValues()[0];
+        info.ultima_linha = ult;
+      }
+    }
+    var erros = planilha.getSheetByName('Erros');
+    if (erros && erros.getLastRow() > 1) {
+      info.erros_registrados = erros.getLastRow() - 1;
+      info.ultimo_erro = erros.getRange(erros.getLastRow(), 1, 1, 3).getDisplayValues()[0];
+    }
+  } catch (err) {
+    info.ok = false;
+    info.erro = String(err);
+  }
+  return resposta_(info);
 }
 
 /** Cria a aba e o cabeçalho na primeira execução. */
