@@ -590,9 +590,8 @@ h1{margin:0;font-family:var(--serif);font-weight:500;color:var(--offwhite)}
     } catch (e) {}
   }
 
-  /* ---------- Ida para o WhatsApp: dispara o Lead ---------- */
+  /* ---------- Ida para o WhatsApp ---------- */
   function goToWhatsApp(url, e) {
-    fireLead();
     if (typeof window.fbq === "function") {
       // dá tempo do pixel registrar antes de sair da página
       if (e) e.preventDefault();
@@ -614,6 +613,7 @@ h1{margin:0;font-family:var(--serif);font-weight:500;color:var(--offwhite)}
     btn.disabled = true;
     btn.innerHTML = SPINNER + "Enviando";
     sendWebhook();
+    fireLead();
 
     var url = waUrl();
     $("waBtn").href = url;
