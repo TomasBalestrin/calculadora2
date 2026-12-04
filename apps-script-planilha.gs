@@ -3,8 +3,8 @@
  * e grava uma linha por lead na planilha.
  *
  * Como instalar:
- *  1. Crie uma planilha nova no Google Sheets.
- *  2. Extensões > Apps Script. Apague o conteúdo e cole este arquivo.
+ *  1. Cole este arquivo no editor do Apps Script.
+ *  2. Confira PLANILHA_ID abaixo: tem de ser o ID da planilha de destino.
  *  3. Implantar > Nova implantação > tipo "App da Web".
  *       Executar como: Eu
  *       Quem tem acesso: Qualquer pessoa
@@ -12,7 +12,20 @@
  *
  * Ao reimplantar depois de editar: Implantar > Gerenciar implantações >
  * ícone de lápis > Versão: Nova versão > Implantar. A URL continua a mesma.
+ * Reimplantar é obrigatório: sem isso a URL continua servindo o código antigo.
+ *
+ * Abrir a URL /exec no navegador mostra um diagnóstico do que o script
+ * está vendo (planilha de destino, nº de leads, última linha).
  */
+
+/**
+ * ID da planilha de destino: o trecho entre /d/ e /edit na URL dela.
+ * Fixar o ID em vez de usar getActiveSpreadsheet() faz o script gravar
+ * sempre nesta planilha, mesmo que o projeto não esteja vinculado a ela
+ * (projeto "solto" criado em script.google.com). Era isso que fazia os
+ * leads desaparecerem: sem vínculo, getActiveSpreadsheet() devolve null.
+ */
+var PLANILHA_ID = '1N8pcMnrC-Sk_b9OhgFRpeI88Nh_VuubvS3SNzquvZ60';
 
 // Ordem das colunas na planilha. Mexer aqui muda a planilha, não o site.
 var COLUNAS = [
@@ -84,15 +97,8 @@ function doPost(e) {
 function doGet() {
   var info = { ok: true, status: 'Webhook ativo' };
   try {
-    var planilha = SpreadsheetApp.getActiveSpreadsheet();
-    if (!planilha) {
-      info.ok = false;
-      info.erro = 'SpreadsheetApp.getActiveSpreadsheet() devolveu null: este ' +
-                  'projeto do Apps Script NÃO está vinculado a uma planilha. ' +
-                  'Crie o script por Extensões > Apps Script de dentro da ' +
-                  'planilha, ou use SpreadsheetApp.openById("ID_DA_PLANILHA").';
-      return resposta_(info);
-    }
+    info.planilha_id_configurado = PLANILHA_ID;
+    var planilha = abrirPlanilha_();
     info.planilha_nome = planilha.getName();
     info.planilha_id = planilha.getId();
     info.planilha_url = planilha.getUrl();
@@ -120,9 +126,25 @@ function doGet() {
   return resposta_(info);
 }
 
+/**
+ * Abre a planilha de destino. Usa o ID fixo e só cai em
+ * getActiveSpreadsheet() se o ID não tiver sido preenchido.
+ */
+function abrirPlanilha_() {
+  if (PLANILHA_ID && PLANILHA_ID.indexOf('COLE_') !== 0) {
+    return SpreadsheetApp.openById(PLANILHA_ID);
+  }
+  var ativa = SpreadsheetApp.getActiveSpreadsheet();
+  if (!ativa) {
+    throw new Error('Defina PLANILHA_ID no topo do script: o projeto não está ' +
+                    'vinculado a nenhuma planilha.');
+  }
+  return ativa;
+}
+
 /** Cria a aba e o cabeçalho na primeira execução. */
 function prepararAba_() {
-  var planilha = SpreadsheetApp.getActiveSpreadsheet();
+  var planilha = abrirPlanilha_();
   var aba = planilha.getSheetByName(ABA);
 
   if (!aba) {
@@ -167,7 +189,7 @@ function resposta_(obj) {
 /** Guarda falhas numa aba separada, para nenhum lead se perder em silêncio. */
 function registrarErro_(err, e) {
   try {
-    var planilha = SpreadsheetApp.getActiveSpreadsheet();
+    var planilha = abrirPlanilha_();
     var aba = planilha.getSheetByName('Erros') || planilha.insertSheet('Erros');
     if (aba.getLastRow() === 0) {
       aba.appendRow(['Data e hora', 'Erro', 'Dados recebidos']);
