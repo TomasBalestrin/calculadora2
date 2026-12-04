@@ -669,9 +669,34 @@ src="https://www.facebook.com/tr?id=1459813422905958&ev=PageView&noscript=1"
       criado_em: new Date().toISOString()
     };
     Object.keys(state.utms).forEach(function (k) { data[k] = state.utms[k]; });
+
+    // Sem mode:"no-cors": o Apps Script responde 302 para googleusercontent.com
+    // e devolve Access-Control-Allow-Origin, então o fetch pode seguir o
+    // redirecionamento e ler a resposta. Com no-cors o navegador aborta no 302
+    // e o lead se perde em silêncio.
+    var body = new URLSearchParams(data);
+    function tentar(n) {
+      return fetch(C.webhookUrl, { method: "POST", keepalive: true, body: body })
+        .then(function (r) {
+          if (!r.ok) throw new Error("HTTP " + r.status);
+          return r.text();
+        })
+        .catch(function (err) {
+          if (n > 0) {
+            return new Promise(function (ok) { setTimeout(ok, 1200); }).then(function () { return tentar(n - 1); });
+          }
+          // Última rede de segurança: sendBeacon sobrevive à saída da página.
+          try {
+            if (navigator.sendBeacon) navigator.sendBeacon(C.webhookUrl, body);
+          } catch (e) {}
+          throw err;
+        });
+    }
     try {
-      fetch(C.webhookUrl, { method: "POST", mode: "no-cors", keepalive: true, body: new URLSearchParams(data) }).catch(function () {});
-    } catch (e) {}
+      return tentar(2);
+    } catch (e) {
+      return Promise.resolve();
+    }
   }
 
   /* ---------- Ida para o WhatsApp ---------- */
